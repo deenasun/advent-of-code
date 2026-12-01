@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"python.terminal.activateEnvironment": true,
+	"settings": {
+		"cursor.cpp.disabledLanguages": [
+			"markdown",
+			"plaintext",
+			"python"
+		]
+	}
+}
